@@ -1,0 +1,11 @@
+datasets
+fastapi
+accelerate>=1.1.0
+numpy
+pandas
+requests
+scikit-learn
+streamlit
+torch
+transformers
+uvicorn[standard]

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# Jupyter and logs
+.ipynb_checkpoints/
+*.log
+
+# OS files
+.DS_Store
+
+# Model and data artifacts
+model_output/
+results/
+data/processed/
+data/raw/
+
+# IDE
+.vscode/
+.idea/
